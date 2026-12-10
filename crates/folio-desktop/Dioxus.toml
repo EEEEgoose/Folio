@@ -1,0 +1,7 @@
+[application]
+name = "folio-desktop"
+default_platform = "desktop"
+
+[bundle]
+identifier = "com.folio.workstation"
+publisher = "Folio Research Workstation"

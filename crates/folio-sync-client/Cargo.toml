@@ -1,0 +1,21 @@
+[package]
+name = "folio-sync-client"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Cursor-based incremental D1 OpLog & R2 attachment sync client with exponential backoff for Folio Desktop"
+
+[dependencies]
+folio-core.workspace = true
+folio-db.workspace = true
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio = { version = "1", features = ["time", "fs"] }
+
+[dev-dependencies]
+folio-worker = { path = "../folio-worker" }
+tokio.workspace = true
+uuid.workspace = true

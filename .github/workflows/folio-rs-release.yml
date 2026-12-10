@@ -1,0 +1,195 @@
+name: Folio-rs Desktop CI & Dual-Platform Build
+
+on:
+  push:
+    branches:
+      - main
+      - master
+      - folio-rs
+      - folio-rs-github
+    tags:
+      - "v*"
+  pull_request:
+    branches:
+      - main
+      - master
+      - folio-rs
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  CARGO_TERM_COLOR: always
+  FOLIO_DISABLE_OS_NOTIFY: "1"
+  FOLIO_NO_TRAY: "1"
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+
+jobs:
+  verify:
+    name: Test & Clippy (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os:
+          - macos-latest
+          - windows-latest
+
+    steps:
+      - name: Checkout repository (SHA-256 & SHA-1 compatible)
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm -rf .git
+          if [ "${#GITHUB_SHA}" -eq 64 ]; then
+            git init --object-format=sha256 .
+          else
+            git init .
+          fi
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git -c protocol.version=2 fetch --no-tags --depth=1 origin "${GITHUB_SHA}"
+          git checkout --detach FETCH_HEAD
+
+      - name: Install Rust stable + wasm32 target + clippy
+        shell: bash
+        run: |
+          rustup toolchain install stable --profile minimal -c clippy -c rustfmt -t wasm32-unknown-unknown
+          rustup default stable
+          rustc -Vv
+          cargo -V
+
+      - name: Cache Cargo registry and build artifacts
+        uses: Swatinem/rust-cache@v2
+
+      - name: Prebuild folio-desktop binary for stdio MCP E2E test
+        run: cargo build -p folio-desktop
+
+      - name: Run full workspace unit & E2E integration tests
+        run: cargo test --workspace
+
+      - name: Enforce zero-warning Clippy across all native crates
+        run: cargo clippy --workspace --all-targets -- -D warnings
+
+      - name: Enforce zero-warning Clippy for Cloudflare Worker (wasm32-unknown-unknown)
+        run: cargo clippy -p folio-worker --target wasm32-unknown-unknown -- -D warnings
+
+  bundle-desktop:
+    name: Bundle Desktop Installer (${{ matrix.platform_name }})
+    needs: verify
+    if: github.event_name != 'pull_request'
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: macos-latest
+            platform_name: macos-arm64
+            artifact_name: folio-desktop-macos-arm64
+          - os: windows-latest
+            platform_name: windows-x64
+            artifact_name: folio-desktop-windows-x64
+
+    steps:
+      - name: Checkout repository (SHA-256 & SHA-1 compatible)
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm -rf .git
+          if [ "${#GITHUB_SHA}" -eq 64 ]; then
+            git init --object-format=sha256 .
+          else
+            git init .
+          fi
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git -c protocol.version=2 fetch --no-tags --depth=1 origin "${GITHUB_SHA}"
+          git checkout --detach FETCH_HEAD
+
+      - name: Install Rust stable toolchain
+        shell: bash
+        run: |
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+
+      - name: Cache Cargo registry and build artifacts
+        uses: Swatinem/rust-cache@v2
+
+      - name: Install Dioxus CLI (dx)
+        uses: taiki-e/install-action@v2
+        with:
+          tool: dioxus-cli
+
+      - name: Build release binary & run headless self-check
+        shell: bash
+        run: |
+          cargo build --release -p folio-desktop
+          mkdir -p dist
+          if [ "${{ runner.os }}" = "Windows" ]; then
+            ./target/release/folio-desktop.exe --data-dir ./target/ci-selfcheck --self-check
+            cp ./target/release/folio-desktop.exe dist/folio-desktop-windows-x64.exe
+          else
+            ./target/release/folio-desktop --data-dir ./target/ci-selfcheck --self-check
+            cp ./target/release/folio-desktop dist/folio-desktop-macos-arm64
+          fi
+
+      - name: Bundle macOS .app & .dmg
+        if: runner.os == 'macOS'
+        shell: bash
+        working-directory: crates/folio-desktop
+        run: |
+          dx bundle --desktop --release --package-types macos --package-types dmg --out-dir ../../dist || {
+            echo "Fallback deterministic macOS .app + .dmg packaging via hdiutil"
+            APP_DIR="../../dist/Folio.app/Contents"
+            mkdir -p "$APP_DIR/MacOS" "$APP_DIR/Resources"
+            cp ../../target/release/folio-desktop "$APP_DIR/MacOS/folio-desktop"
+            cat > "$APP_DIR/Info.plist" <<'PLIST'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+            <key>CFBundleDisplayName</key><string>Folio 科研工作台</string>
+            <key>CFBundleExecutable</key><string>folio-desktop</string>
+            <key>CFBundleIdentifier</key><string>com.folio.workstation</string>
+            <key>CFBundleName</key><string>Folio</string>
+            <key>CFBundlePackageType</key><string>APPL</string>
+            <key>CFBundleShortVersionString</key><string>0.1.0</string>
+            <key>NSHighResolutionCapable</key><true/>
+          </dict>
+          </plist>
+          PLIST
+            hdiutil create -volname "Folio Research Workstation" -srcfolder "../../dist/Folio.app" -ov -format UDZO "../../dist/Folio-macos-arm64.dmg"
+          }
+
+      - name: Bundle Windows .msi / NSIS .exe installer & portable zip
+        if: runner.os == 'Windows'
+        shell: bash
+        working-directory: crates/folio-desktop
+        run: |
+          dx bundle --desktop --release --package-types msi --package-types nsis --out-dir ../../dist || \
+          dx bundle --desktop --release --package-types nsis --out-dir ../../dist || \
+          echo "Note: dx installer bundler skipped; standalone Windows WebView2 .exe and portable .zip are ready"
+          7z a -tzip ../../dist/Folio-windows-x64-portable.zip ../../dist/folio-desktop-windows-x64.exe
+
+      - name: Upload platform installer artifacts
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.artifact_name }}
+          path: |
+            dist/*.dmg
+            dist/*.msi
+            dist/*.exe
+            dist/*.zip
+            dist/folio-desktop-macos-arm64
+          if-no-files-found: error
+
+      - name: Publish installers to GitHub Release (on version tag)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v3
+        with:
+          files: |
+            dist/*.dmg
+            dist/*.msi
+            dist/*.exe
+            dist/*.zip

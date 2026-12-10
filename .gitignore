@@ -1,0 +1,30 @@
+# Rust / Dioxus / Cloudflare Worker build artifacts
+/target/
+/.dioxus/
+/dist/
+build/
+.wrangler/
+
+# Local SQLite databases & WAL files (never commit active DBs)
+*.db
+*.db-wal
+*.db-shm
+
+# Local imports & snapshots
+data/imports/*
+!data/imports/.gitkeep
+data/backups/
+data/uploads/
+
+# OS & Seafile / local workspace coexistence ignores
+.DS_Store
+*.log
+.env
+.env.local
+node_modules/
+.next/
+out/
+data/pglite/
+data/postgres/
+tsconfig*.tsbuildinfo
+科研成果总账*.html

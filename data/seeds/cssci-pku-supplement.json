@@ -1,0 +1,767 @@
+[
+  {
+    "catalogSeq": 1001,
+    "name": "中国地方志",
+    "tier": "核心收录",
+    "disciplineGroupId": "hum",
+    "disciplineGroupName": "人文学科（文史哲艺）",
+    "categoryId": "hist",
+    "categoryName": "历史学（含考古学）",
+    "categoryShort": "历史学·考古",
+    "subDiscipline": "方志学与区域文化",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=中国地方志"
+  },
+  {
+    "catalogSeq": 1002,
+    "name": "农业考古",
+    "tier": "核心收录",
+    "disciplineGroupId": "hum",
+    "disciplineGroupName": "人文学科（文史哲艺）",
+    "categoryId": "hist",
+    "categoryName": "历史学（含考古学）",
+    "categoryShort": "历史学·考古",
+    "subDiscipline": "专门史与考古",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=农业考古"
+  },
+  {
+    "catalogSeq": 1003,
+    "name": "古籍整理研究学刊",
+    "tier": "核心收录",
+    "disciplineGroupId": "hum",
+    "disciplineGroupName": "人文学科（文史哲艺）",
+    "categoryId": "hist",
+    "categoryName": "历史学（含考古学）",
+    "categoryShort": "历史学·考古",
+    "subDiscipline": "文献学与古籍整理",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=古籍整理研究学刊"
+  },
+  {
+    "catalogSeq": 1004,
+    "name": "唐史论丛",
+    "tier": "核心收录",
+    "disciplineGroupId": "hum",
+    "disciplineGroupName": "人文学科（文史哲艺）",
+    "categoryId": "hist",
+    "categoryName": "历史学（含考古学）",
+    "categoryShort": "历史学·考古",
+    "subDiscipline": "断代史",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=唐史论丛"
+  },
+  {
+    "catalogSeq": 1005,
+    "name": "红楼梦学刊",
+    "tier": "核心收录",
+    "disciplineGroupId": "hum",
+    "disciplineGroupName": "人文学科（文史哲艺）",
+    "categoryId": "chn",
+    "categoryName": "中国语言文学",
+    "categoryShort": "中国语言文学",
+    "subDiscipline": "中国古代文学",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=红楼梦学刊"
+  },
+  {
+    "catalogSeq": 1006,
+    "name": "修辞学习",
+    "tier": "核心收录",
+    "disciplineGroupId": "hum",
+    "disciplineGroupName": "人文学科（文史哲艺）",
+    "categoryId": "chn",
+    "categoryName": "中国语言文学",
+    "categoryShort": "中国语言文学",
+    "subDiscipline": "修辞学与语言学",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=修辞学习"
+  },
+  {
+    "catalogSeq": 1007,
+    "name": "外语研究",
+    "tier": "核心收录",
+    "disciplineGroupId": "hum",
+    "disciplineGroupName": "人文学科（文史哲艺）",
+    "categoryId": "fl",
+    "categoryName": "外国语言文学",
+    "categoryShort": "外国语言文学",
+    "subDiscipline": "外国语言学及应用语言学",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=外语研究"
+  },
+  {
+    "catalogSeq": 1008,
+    "name": "解放军外国语学院学报",
+    "tier": "核心收录",
+    "disciplineGroupId": "hum",
+    "disciplineGroupName": "人文学科（文史哲艺）",
+    "categoryId": "fl",
+    "categoryName": "外国语言文学",
+    "categoryShort": "外国语言文学",
+    "subDiscipline": "外语教学与研究",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=解放军外国语学院学报"
+  },
+  {
+    "catalogSeq": 1009,
+    "name": "教育学术月刊",
+    "tier": "核心收录",
+    "disciplineGroupId": "edu",
+    "disciplineGroupName": "教育·心理·体育·传新",
+    "categoryId": "edu",
+    "categoryName": "教育学",
+    "categoryShort": "教育学",
+    "subDiscipline": "教育基本理论",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=教育学术月刊"
+  },
+  {
+    "catalogSeq": 1010,
+    "name": "高教探索",
+    "tier": "核心收录",
+    "disciplineGroupId": "edu",
+    "disciplineGroupName": "教育·心理·体育·传新",
+    "categoryId": "edu",
+    "categoryName": "教育学",
+    "categoryShort": "教育学",
+    "subDiscipline": "高等教育研究",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=高教探索"
+  },
+  {
+    "catalogSeq": 1011,
+    "name": "教学与管理",
+    "tier": "核心收录",
+    "disciplineGroupId": "edu",
+    "disciplineGroupName": "教育·心理·体育·传新",
+    "categoryId": "edu",
+    "categoryName": "教育学",
+    "categoryShort": "教育学",
+    "subDiscipline": "基础教育管理",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=教学与管理"
+  },
+  {
+    "catalogSeq": 1012,
+    "name": "教育理论与实践",
+    "tier": "核心收录",
+    "disciplineGroupId": "edu",
+    "disciplineGroupName": "教育·心理·体育·传新",
+    "categoryId": "edu",
+    "categoryName": "教育学",
+    "categoryShort": "教育学",
+    "subDiscipline": "教育基本理论",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=教育理论与实践"
+  },
+  {
+    "catalogSeq": 1013,
+    "name": "中国成人教育",
+    "tier": "核心收录",
+    "disciplineGroupId": "edu",
+    "disciplineGroupName": "教育·心理·体育·传新",
+    "categoryId": "edu",
+    "categoryName": "教育学",
+    "categoryShort": "教育学",
+    "subDiscipline": "继续与职业教育",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=中国成人教育"
+  },
+  {
+    "catalogSeq": 1014,
+    "name": "心理研究",
+    "tier": "核心收录",
+    "disciplineGroupId": "edu",
+    "disciplineGroupName": "教育·心理·体育·传新",
+    "categoryId": "psy",
+    "categoryName": "心理学",
+    "categoryShort": "心理学",
+    "subDiscipline": "基础与应用心理",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=心理研究"
+  },
+  {
+    "catalogSeq": 1015,
+    "name": "商业经济研究",
+    "tier": "核心收录",
+    "disciplineGroupId": "soc",
+    "disciplineGroupName": "社会科学（马经法政社民）",
+    "categoryId": "econ",
+    "categoryName": "经济学",
+    "categoryShort": "经济学",
+    "subDiscipline": "流通与贸易经济",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=商业经济研究"
+  },
+  {
+    "catalogSeq": 1016,
+    "name": "价格理论与实践",
+    "tier": "核心收录",
+    "disciplineGroupId": "soc",
+    "disciplineGroupName": "社会科学（马经法政社民）",
+    "categoryId": "econ",
+    "categoryName": "经济学",
+    "categoryShort": "经济学",
+    "subDiscipline": "价格与市场经济",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=价格理论与实践"
+  },
+  {
+    "catalogSeq": 1017,
+    "name": "企业经济",
+    "tier": "核心收录",
+    "disciplineGroupId": "mgmt",
+    "disciplineGroupName": "管理·图情·地理规划",
+    "categoryId": "mgmt",
+    "categoryName": "管理学（含统计学）",
+    "categoryShort": "管理学·统计",
+    "subDiscipline": "企业管理与工商管理",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=企业经济"
+  },
+  {
+    "catalogSeq": 1018,
+    "name": "领导科学",
+    "tier": "核心收录",
+    "disciplineGroupId": "mgmt",
+    "disciplineGroupName": "管理·图情·地理规划",
+    "categoryId": "mgmt",
+    "categoryName": "管理学（含统计学）",
+    "categoryShort": "管理学·统计",
+    "subDiscipline": "行政与领导管理",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=领导科学"
+  },
+  {
+    "catalogSeq": 1019,
+    "name": "技术经济与管理研究",
+    "tier": "核心收录",
+    "disciplineGroupId": "mgmt",
+    "disciplineGroupName": "管理·图情·地理规划",
+    "categoryId": "mgmt",
+    "categoryName": "管理学（含统计学）",
+    "categoryShort": "管理学·统计",
+    "subDiscipline": "技术经济与创新管理",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=技术经济与管理研究"
+  },
+  {
+    "catalogSeq": 1020,
+    "name": "河北法学",
+    "tier": "核心收录",
+    "disciplineGroupId": "soc",
+    "disciplineGroupName": "社会科学（马经法政社民）",
+    "categoryId": "law",
+    "categoryName": "法学",
+    "categoryShort": "法学",
+    "subDiscipline": "综合法学",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=河北法学"
+  },
+  {
+    "catalogSeq": 1021,
+    "name": "人民司法",
+    "tier": "核心收录",
+    "disciplineGroupId": "soc",
+    "disciplineGroupName": "社会科学（马经法政社民）",
+    "categoryId": "law",
+    "categoryName": "法学",
+    "categoryShort": "法学",
+    "subDiscipline": "司法实务研究",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=人民司法"
+  },
+  {
+    "catalogSeq": 1022,
+    "name": "青年探索",
+    "tier": "核心收录",
+    "disciplineGroupId": "soc",
+    "disciplineGroupName": "社会科学（马经法政社民）",
+    "categoryId": "soc",
+    "categoryName": "社会学（含人口学）",
+    "categoryShort": "社会学·人口",
+    "subDiscipline": "青年与社会治理",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=青年探索"
+  },
+  {
+    "catalogSeq": 1023,
+    "name": "西北人口",
+    "tier": "核心收录",
+    "disciplineGroupId": "soc",
+    "disciplineGroupName": "社会科学（马经法政社民）",
+    "categoryId": "soc",
+    "categoryName": "社会学（含人口学）",
+    "categoryShort": "社会学·人口",
+    "subDiscipline": "人口学与社会保障",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=西北人口"
+  },
+  {
+    "catalogSeq": 1024,
+    "name": "南方人口",
+    "tier": "核心收录",
+    "disciplineGroupId": "soc",
+    "disciplineGroupName": "社会科学（马经法政社民）",
+    "categoryId": "soc",
+    "categoryName": "社会学（含人口学）",
+    "categoryShort": "社会学·人口",
+    "subDiscipline": "人口学",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=南方人口"
+  },
+  {
+    "catalogSeq": 1025,
+    "name": "中国宗教",
+    "tier": "核心收录",
+    "disciplineGroupId": "hum",
+    "disciplineGroupName": "人文学科（文史哲艺）",
+    "categoryId": "phil",
+    "categoryName": "哲学（含宗教学）",
+    "categoryShort": "哲学·宗教学",
+    "subDiscipline": "宗教学",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=中国宗教"
+  },
+  {
+    "catalogSeq": 1026,
+    "name": "学校党建与思想教育",
+    "tier": "核心收录",
+    "disciplineGroupId": "soc",
+    "disciplineGroupName": "社会科学（马经法政社民）",
+    "categoryId": "marx",
+    "categoryName": "马克思主义理论",
+    "categoryShort": "马克思主义理论",
+    "subDiscipline": "思想政治教育",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=学校党建与思想教育"
+  },
+  {
+    "catalogSeq": 1027,
+    "name": "青年记者",
+    "tier": "核心收录",
+    "disciplineGroupId": "edu",
+    "disciplineGroupName": "教育·心理·体育·传新",
+    "categoryId": "jour",
+    "categoryName": "新闻传播学（含编辑出版）",
+    "categoryShort": "新闻传播学",
+    "subDiscipline": "新闻实务与传播",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=青年记者"
+  },
+  {
+    "catalogSeq": 1028,
+    "name": "传媒",
+    "tier": "核心收录",
+    "disciplineGroupId": "edu",
+    "disciplineGroupName": "教育·心理·体育·传新",
+    "categoryId": "jour",
+    "categoryName": "新闻传播学（含编辑出版）",
+    "categoryShort": "新闻传播学",
+    "subDiscipline": "传媒经济与融合出版",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=传媒"
+  },
+  {
+    "catalogSeq": 1029,
+    "name": "新世纪图书馆",
+    "tier": "核心收录",
+    "disciplineGroupId": "mgmt",
+    "disciplineGroupName": "管理·图情·地理规划",
+    "categoryId": "lis",
+    "categoryName": "信息资源管理（图书情报与档案）",
+    "categoryShort": "信息资源·图情档",
+    "subDiscipline": "图书馆学",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=新世纪图书馆"
+  },
+  {
+    "catalogSeq": 1030,
+    "name": "档案管理",
+    "tier": "核心收录",
+    "disciplineGroupId": "mgmt",
+    "disciplineGroupName": "管理·图情·地理规划",
+    "categoryId": "lis",
+    "categoryName": "信息资源管理（图书情报与档案）",
+    "categoryShort": "信息资源·图情档",
+    "subDiscipline": "档案学",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=档案管理"
+  },
+  {
+    "catalogSeq": 1031,
+    "name": "美术观察",
+    "tier": "核心收录",
+    "disciplineGroupId": "hum",
+    "disciplineGroupName": "人文学科（文史哲艺）",
+    "categoryId": "art",
+    "categoryName": "艺术学（含建筑与设计）",
+    "categoryShort": "艺术学·设计",
+    "subDiscipline": "美术学与艺术理论",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=美术观察"
+  },
+  {
+    "catalogSeq": 1032,
+    "name": "电影文学",
+    "tier": "核心收录",
+    "disciplineGroupId": "hum",
+    "disciplineGroupName": "人文学科（文史哲艺）",
+    "categoryId": "art",
+    "categoryName": "艺术学（含建筑与设计）",
+    "categoryShort": "艺术学·设计",
+    "subDiscipline": "戏剧与影视学",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=电影文学"
+  },
+  {
+    "catalogSeq": 1033,
+    "name": "学术探索",
+    "tier": "核心收录",
+    "disciplineGroupId": "gen",
+    "disciplineGroupName": "综合社科·高校学报·文摘",
+    "categoryId": "comp",
+    "categoryName": "综合性社科期刊",
+    "categoryShort": "综合性社科",
+    "subDiscipline": "地方综合社科",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=学术探索"
+  },
+  {
+    "catalogSeq": 1034,
+    "name": "社会科学家",
+    "tier": "核心收录",
+    "disciplineGroupId": "gen",
+    "disciplineGroupName": "综合社科·高校学报·文摘",
+    "categoryId": "comp",
+    "categoryName": "综合性社科期刊",
+    "categoryShort": "综合性社科",
+    "subDiscipline": "综合社科与文旅",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=社会科学家"
+  },
+  {
+    "catalogSeq": 1035,
+    "name": "深圳大学学报（人文社会科学版）",
+    "tier": "核心收录",
+    "disciplineGroupId": "gen",
+    "disciplineGroupName": "综合社科·高校学报·文摘",
+    "categoryId": "univ",
+    "categoryName": "高校综合性社科学报",
+    "categoryShort": "高校社科学报",
+    "subDiscipline": "高校综合性社科学报",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=深圳大学学报"
+  },
+  {
+    "catalogSeq": 1036,
+    "name": "苏州大学学报（哲学社会科学版）",
+    "tier": "核心收录",
+    "disciplineGroupId": "gen",
+    "disciplineGroupName": "综合社科·高校学报·文摘",
+    "categoryId": "univ",
+    "categoryName": "高校综合性社科学报",
+    "categoryShort": "高校社科学报",
+    "subDiscipline": "高校综合性社科学报",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI来源",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=苏州大学学报"
+  },
+  {
+    "catalogSeq": 1037,
+    "name": "南京师大学报（社会科学版）",
+    "tier": "核心收录",
+    "disciplineGroupId": "gen",
+    "disciplineGroupName": "综合社科·高校学报·文摘",
+    "categoryId": "univ",
+    "categoryName": "高校综合性社科学报",
+    "categoryShort": "高校社科学报",
+    "subDiscipline": "高校综合性社科学报",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI来源",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=南京师大学报"
+  },
+  {
+    "catalogSeq": 1038,
+    "name": "河海大学学报（哲学社会科学版）",
+    "tier": "核心收录",
+    "disciplineGroupId": "gen",
+    "disciplineGroupName": "综合社科·高校学报·文摘",
+    "categoryId": "univ",
+    "categoryName": "高校综合性社科学报",
+    "categoryShort": "高校社科学报",
+    "subDiscipline": "高校综合性社科学报",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=河海大学学报"
+  },
+  {
+    "catalogSeq": 1039,
+    "name": "江苏大学学报（社会科学版）",
+    "tier": "核心收录",
+    "disciplineGroupId": "gen",
+    "disciplineGroupName": "综合社科·高校学报·文摘",
+    "categoryId": "univ",
+    "categoryName": "高校综合性社科学报",
+    "categoryShort": "高校社科学报",
+    "subDiscipline": "高校综合性社科学报",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=江苏大学学报"
+  },
+  {
+    "catalogSeq": 1040,
+    "name": "河南师范大学学报（哲学社会科学版）",
+    "tier": "核心收录",
+    "disciplineGroupId": "gen",
+    "disciplineGroupName": "综合社科·高校学报·文摘",
+    "categoryId": "univ",
+    "categoryName": "高校综合性社科学报",
+    "categoryShort": "高校社科学报",
+    "subDiscipline": "高校综合性社科学报",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=河南师范大学学报"
+  },
+  {
+    "catalogSeq": 1041,
+    "name": "西北师大学报（社会科学版）",
+    "tier": "核心收录",
+    "disciplineGroupId": "gen",
+    "disciplineGroupName": "综合社科·高校学报·文摘",
+    "categoryId": "univ",
+    "categoryName": "高校综合性社科学报",
+    "categoryShort": "高校社科学报",
+    "subDiscipline": "高校综合性社科学报",
+    "crossCategories": [],
+    "region": "中国大陆",
+    "flags": [],
+    "externalIndexes": [
+      "CSSCI扩展",
+      "北大核心"
+    ],
+    "cnkiUrl": "https://navi.cnki.net/knavi/journals/search?q=西北师大学报"
+  }
+]

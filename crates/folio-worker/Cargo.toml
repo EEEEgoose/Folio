@@ -1,0 +1,24 @@
+[package]
+name = "folio-worker"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Cloudflare Worker (workers-rs WASM) + D1 + R2 incremental OpLog sync relay for Folio research groups"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+folio-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+worker = { version = "0.9", features = ["d1"] }
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+chrono.workspace = true
+rusqlite.workspace = true
+tokio.workspace = true
+uuid.workspace = true
